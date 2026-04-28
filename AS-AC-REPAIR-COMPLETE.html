@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AS AC REPAIR - Professional AC Services 24/7 in Thane & Mumbai</title>
+    <meta name="description" content="Expert AC repair and maintenance services available 24/7 across Thane and Mumbai. Professional technicians, 30-minute response time.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --background: #ffffff;
+            --foreground: #0f3a7d;
+            --primary: #0066ff;
+            --primary-light: #4da6ff;
+            --muted: #4a7ba7;
+            --border: #cce5ff;
+            --card-bg: #f0f7ff;
+            --text-muted: #7a9bb5;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--background);
+            color: var(--foreground);
+            line-height: 1.6;
+        }
+
+        /* NAVBAR */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: white;
+            border-bottom: 1px solid var(--border);
+            padding: 1rem 2rem;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0, 102, 255, 0.1);
+        }
+
+        .navbar-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--foreground);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        .cta-button {
+            background-color: var(--primary);
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 0.5rem;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+
+        .cta-button:hover {
+            background-color: #0052cc;
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            nav {
+                padding: 1rem;
+            }
+        }
+
+        /* SECTIONS */
+        section {
+            padding: 4rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        section.hero {
+            margin-top: 80px;
+            padding: 5rem 2rem;
+            background: linear-gradient(135deg, #f0f7ff 0%, #ffffff 100%);
+        }
+
+        h1, h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        p {
+            margin-bottom: 1rem;
+            color: var(--text-muted);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 0.5rem;
+            padding: 2rem;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 102, 255, 0.2);
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: var(--card-bg);
+            border: 1px solid var(--primary);
+            color: var(--primary);
+            padding: 0.5rem 1rem;
+            border-radius: 999px;
+            margin-bottom: 1rem;
+            font-size: 0.875rem;
+            font-weight: 600;
+        }
+
+        .badge-dot {
+            width: 0.5rem;
+            height: 0.5rem;
+            background: var(--primary);
+            border-radius: 50%;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            background: var(--primary);
+            color: white;
+            padding: 3rem;
+            border-radius: 0.5rem;
+            text-align: center;
+            margin: 2rem 0;
+        }
+
+        .stat-number {
+            font-size: 3rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            font-size: 0.875rem;
+            opacity: 0.9;
+        }
+
+        .review-card {
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 0.5rem;
+            padding: 2rem;
+        }
+
+        .rating {
+            color: #ffc107;
+            margin-bottom: 0.5rem;
+        }
+
+        .button {
+            display: inline-block;
+            background-color: var(--primary);
+            color: white;
+            padding: 1rem 2rem;
+            border-radius: 0.5rem;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 1rem;
+            transition: background-color 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+
+        .button:hover {
+            background-color: #0052cc;
+        }
+
+        .contact-form {
+            max-width: 600px;
+            margin: 2rem auto;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.75rem;
+            border: 1px solid var(--border);
+            border-radius: 0.5rem;
+            font-family: inherit;
+            font-size: 1rem;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: var(--foreground);
+            color: white;
+            padding: 3rem 2rem 1rem;
+            margin-top: 4rem;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h4 {
+            margin-bottom: 1rem;
+        }
+
+        .footer-section a {
+            display: block;
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            margin-bottom: 0.5rem;
+            transition: color 0.3s;
+        }
+
+        .footer-section a:hover {
+            color: var(--primary-light);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            padding-top: 2rem;
+            text-align: center;
+            color: rgba(255, 255, 255, 0.6);
+        }
+
+        @media (max-width: 768px) {
+            h1, h2 {
+                font-size: 1.8rem;
+            }
+            .stats {
+                grid-template-columns: 1fr;
+            }
+            section {
+                padding: 2rem 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav>
+        <div class="navbar-container">
+            <div class="logo">AS AC REPAIR</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#why-us">Why Us</a></li>
+                <li><a href="#process">Process</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#areas">Areas</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="tel:+919326056753" class="cta-button">Call Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- HOME SECTION -->
+    <section id="home" class="hero">
+        <h1>Expert <span style="color: var(--primary);">AC Repair</span> & Service</h1>
+        <p style="font-size: 1.25rem; color: var(--text-muted); margin-bottom: 2rem;">Professional AC repair and maintenance services available 24/7 across Thane and Mumbai</p>
+        <a href="tel:+919326056753" class="button">Call Now: +91 93260 56753</a>
+        <a href="#contact" class="button" style="margin-left: 1rem; background-color: transparent; border: 2px solid var(--primary); color: var(--primary);">Get in Touch</a>
+    </section>
+
+    <!-- TRUST SECTION -->
+    <section class="stats">
+        <div>
+            <div class="stat-number">Certified</div>
+            <div class="stat-label">Technicians</div>
+        </div>
+        <div>
+            <div class="stat-number">30 Min</div>
+            <div class="stat-label">Response Time</div>
+        </div>
+        <div>
+            <div class="stat-number">100%</div>
+            <div class="stat-label">Satisfaction</div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services">
+        <h2>Our Services</h2>
+        <p>Comprehensive AC repair and maintenance solutions for residential and commercial customers</p>
+        <div class="grid">
+            <div class="card">
+                <h3>AC Installation</h3>
+                <p>Professional installation of new AC units with complete setup and testing</p>
+            </div>
+            <div class="card">
+                <h3>Repair & Maintenance</h3>
+                <p>Quick diagnosis and repair of AC problems with genuine parts</p>
+            </div>
+            <div class="card">
+                <h3>Cleaning & Servicing</h3>
+                <p>Regular maintenance to keep your AC running efficiently and quietly</p>
+            </div>
+            <div class="card">
+                <h3>Gas Refill</h3>
+                <p>Proper refrigerant refilling with leak detection and fixing</p>
+            </div>
+            <div class="card">
+                <h3>Compressor Repair</h3>
+                <p>Expert repair and replacement of faulty compressors</p>
+            </div>
+            <div class="card">
+                <h3>Emergency Service</h3>
+                <p>24/7 emergency repair service for urgent AC problems</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY US SECTION -->
+    <section id="why-us" style="background-color: var(--card-bg);">
+        <h2>Why Choose AS AC REPAIR?</h2>
+        <p>We are the most trusted AC service provider in Thane with years of experience</p>
+        <div class="grid">
+            <div class="card">
+                <h3>Expert Technicians</h3>
+                <p>Certified and experienced technicians trained on latest AC technology</p>
+            </div>
+            <div class="card">
+                <h3>Fast Response</h3>
+                <p>30-minute response time guarantee for all service calls</p>
+            </div>
+            <div class="card">
+                <h3>Transparent Pricing</h3>
+                <p>Clear and upfront pricing with no hidden charges</p>
+            </div>
+            <div class="card">
+                <h3>Genuine Parts</h3>
+                <p>We use only genuine and original AC parts for all repairs</p>
+            </div>
+            <div class="card">
+                <h3>Warranty</h3>
+                <p>All services come with comprehensive warranty on parts and labor</p>
+            </div>
+            <div class="card">
+                <h3>24/7 Available</h3>
+                <p>Round-the-clock customer support and emergency services</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROCESS SECTION -->
+    <section id="process">
+        <h2>How We Work</h2>
+        <p>Simple 4-step process to get your AC repaired</p>
+        <div class="grid" style="grid-template-columns: repeat(4, 1fr);">
+            <div class="card" style="text-align: center;">
+                <h3 style="color: var(--primary); font-size: 2rem;">1</h3>
+                <h3>Call Us</h3>
+                <p>Call or contact us and describe your AC problem</p>
+            </div>
+            <div class="card" style="text-align: center;">
+                <h3 style="color: var(--primary); font-size: 2rem;">2</h3>
+                <h3>Appointment</h3>
+                <p>We schedule a technician visit at your convenience</p>
+            </div>
+            <div class="card" style="text-align: center;">
+                <h3 style="color: var(--primary); font-size: 2rem;">3</h3>
+                <h3>Diagnosis</h3>
+                <p>Our expert diagnoses the problem accurately</p>
+            </div>
+            <div class="card" style="text-align: center;">
+                <h3 style="color: var(--primary); font-size: 2rem;">4</h3>
+                <h3>Repair</h3>
+                <p>We fix it and test to ensure perfect working</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- REVIEWS SECTION -->
+    <section id="reviews" style="background-color: var(--card-bg);">
+        <h2>Customer Reviews</h2>
+        <p>What our satisfied customers say about us</p>
+        
+        <div class="stats" style="background-color: var(--primary); margin-bottom: 3rem;">
+            <div>
+                <div class="stat-number">4.9</div>
+                <div class="stat-label">Out of 5 Stars</div>
+            </div>
+            <div>
+                <div class="stat-number">500+</div>
+                <div class="stat-label">Customer Reviews</div>
+            </div>
+            <div>
+                <div class="stat-number">99%</div>
+                <div class="stat-label">Satisfaction Rate</div>
+            </div>
+        </div>
+
+        <div class="grid">
+            <div class="review-card">
+                <div class="rating">★★★★★</div>
+                <h3>Excellent Service!</h3>
+                <p>"Very professional team. They fixed my AC in no time. Highly recommended!"</p>
+                <strong>- Rajesh K.</strong>
+            </div>
+            <div class="review-card">
+                <div class="rating">★★★★★</div>
+                <h3>Best in Town</h3>
+                <p>"Best AC repair service I've used. Great customer support and fair pricing."</p>
+                <strong>- Priya S.</strong>
+            </div>
+            <div class="review-card">
+                <div class="rating">★★★★★</div>
+                <h3>Very Reliable</h3>
+                <p>"They came within 30 minutes and fixed everything perfectly. Thank you!"</p>
+                <strong>- Amit P.</strong>
+            </div>
+            <div class="review-card">
+                <div class="rating">★★★★★</div>
+                <h3>Highly Professional</h3>
+                <p>"Amazing service quality. They were polite, professional, and efficient."</p>
+                <strong>- Neha M.</strong>
+            </div>
+            <div class="review-card">
+                <div class="rating">★★★★★</div>
+                <h3>Quick & Reliable</h3>
+                <p>"Very quick response time. They diagnosed and fixed the problem immediately."</p>
+                <strong>- Vikram T.</strong>
+            </div>
+            <div class="review-card">
+                <div class="rating">★★★★★</div>
+                <h3>Trustworthy Service</h3>
+                <p>"They gave transparent pricing and fixed my AC perfectly. Will call again!"</p>
+                <strong>- Sunita R.</strong>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICE AREAS SECTION -->
+    <section id="areas">
+        <h2>Service Areas - 24/7 Availability</h2>
+        <p>We provide professional AC repair services across all areas in Thane and Mumbai</p>
+        <div class="grid">
+            <div class="card" style="border-left: 4px solid var(--primary);">
+                <h3>Mira Road East</h3>
+                <p>Available 24/7 for all AC repair needs</p>
+            </div>
+            <div class="card" style="border-left: 4px solid var(--primary);">
+                <h3>Goregaon</h3>
+                <p>Available 24/7 for all AC repair needs</p>
+            </div>
+            <div class="card" style="border-left: 4px solid var(--primary);">
+                <h3>Dahisar</h3>
+                <p>Available 24/7 for all AC repair needs</p>
+            </div>
+            <div class="card" style="border-left: 4px solid var(--primary);">
+                <h3>Andheri</h3>
+                <p>Available 24/7 for all AC repair needs</p>
+            </div>
+            <div class="card" style="border-left: 4px solid var(--primary);">
+                <h3>Borivali</h3>
+                <p>Available 24/7 for all AC repair needs</p>
+            </div>
+            <div class="card" style="border-left: 4px solid var(--primary);">
+                <h3>Thane Central</h3>
+                <p>Available 24/7 for all AC repair needs</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" style="background-color: var(--card-bg);">
+        <h2>Contact Us</h2>
+        <p>Get in touch with us for any AC repair needs</p>
+        
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; margin: 3rem 0;">
+            <div>
+                <h3>Quick Contact</h3>
+                <p><strong>Phone:</strong> <a href="tel:+919326056753" style="color: var(--primary); text-decoration: none;">+91 93260 56753</a></p>
+                <p><strong>Email:</strong> <a href="mailto:asacrepairandservices@gmail.com" style="color: var(--primary); text-decoration: none;">asacrepairandservices@gmail.com</a></p>
+                <p><strong>Address:</strong> CHS LTD, Shop 27, Ostwal Ashadeep, Mira Bhayandar Rd, opp. Vijay Sales, Mira Road East, Thane — 401107, Maharashtra</p>
+                <p><strong>Hours:</strong> 24/7 Available</p>
+            </div>
+            
+            <div class="contact-form">
+                <h3>Send us a Message</h3>
+                <form onsubmit="handleSubmit(event)">
+                    <div class="form-group">
+                        <label>Name</label>
+                        <input type="text" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Phone</label>
+                        <input type="tel" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Message</label>
+                        <textarea name="message" required></textarea>
+                    </div>
+                    <button type="submit" class="button">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section style="background: linear-gradient(135deg, var(--primary) 0%, #0052cc 100%); color: white; text-align: center;">
+        <h2>Need AC Repair Right Now?</h2>
+        <p style="color: rgba(255, 255, 255, 0.9); font-size: 1.1rem;">Don't wait, contact us immediately for quick response</p>
+        <a href="tel:+919326056753" class="button" style="background-color: white; color: var(--primary); margin-top: 2rem;">
+            Call Now: +91 93260 56753
+        </a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>AS AC REPAIR</h4>
+                <p>Professional AC repair and maintenance services available 24/7 across Thane and Mumbai.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <a href="#home">Home</a>
+                <a href="#services">Services</a>
+                <a href="#why-us">Why Us</a>
+                <a href="#areas">Service Areas</a>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <a href="tel:+919326056753">+91 93260 56753</a>
+                <a href="mailto:asacrepairandservices@gmail.com">asacrepairandservices@gmail.com</a>
+                <p style="margin-top: 1rem; font-size: 0.9rem;">CHS LTD, Shop 27, Ostwal Ashadeep, Mira Road East, Thane — 401107</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 AS AC REPAIR. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        function handleSubmit(event) {
+            event.preventDefault();
+            const name = event.target.name.value;
+            const email = event.target.email.value;
+            const phone = event.target.phone.value;
+            const message = event.target.message.value;
+            
+            const subject = "AC Repair Inquiry from " + name;
+            const body = `Name: ${name}\nEmail: ${email}\nPhone: ${phone}\n\nMessage:\n${message}`;
+            
+            window.location.href = `mailto:asacrepairandservices@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        }
+    </script>
+</body>
+</html>
